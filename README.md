@@ -6,9 +6,14 @@
 - **Team number**: Team 5
 
 ## Team Members
+## Team Members
 | Student name | Student ID | Main contribution |
 |--------------|------------|-------------------|
-|              |            |                   |
+| الأمير جرجس عبدالله عطيه | 212400155 | ... |
+| أندرو عادل ابرام زاخري | 212400174 | ... |
+| ندي أحمد عزت | 212400832 | ... |
+| نوران خالد عبدالعظيم | 212401346 | ... |
+| سما عمرو أبو الغيث عبد العظيم | 212400488 | ... |
 
 ## Application Overview
 This MASM x86 application implements a Lookup Table Data Reconstruction Engine for embedded and low-level data processing. The system maintains a table of eight frequently used measurement values and stores byte-sized indices referring to values in that table. The application reconstructs the measurement sequence, records the corresponding relative byte offsets, and calculates the sum of the reconstructed measurements.
