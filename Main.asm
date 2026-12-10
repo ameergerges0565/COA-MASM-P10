@@ -1,7 +1,3 @@
-; MASM-P10 — Lookup Table Data Reconstruction Engine
-; Part of COA Fall 2026 Final Project
-; Five mini-projects | 8 public test cases | 100 marks
-; Source: Assembly Language for x86 Processors — Chapters 1–4
 
 INCLUDE Irvine32.inc
 INCLUDE COAOutput.inc
